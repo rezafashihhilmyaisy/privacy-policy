@@ -29,4 +29,4 @@ The App is not directed at children under 13.
 If this policy changes, the updated version will be posted at the same address with a new date.
 
 ## Contact
-[your email address]
+rezafashih@gmail.com
